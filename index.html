@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infinity Tec — Tecnología para todos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="container topbar-grid">
+<div class="brand">
+<img src="logo.jpg" alt="Infinity Tec" class="logo">
+<span class="brand-name">Infinity TEC</span>
+</div>
+<div class="search">
+<input id="searchInput" type="search" placeholder="Buscar productos, marcas...">
+</header>
+
+<div class="carrito-contenedor">
+    <h2>🛒 Tu Carrito</h2>
+    
+    <div id="cartItems">
+        <p>Tu carrito está vacío.</p>
+    </div>
+    
+    <hr>
+    
+    <h3>Total: $<span id="cartTotal">0.00</span></h3>
+    
+    <button id="checkoutBtn" class="btn">Finalizar Compra</button>
+</div>
+
+<div id="checkoutModal" class="modal-overlay">
+    <div class="modal-content">
+        <h2>¡Gracias por su compra!</h2>
+        <p>Su total es:</p>
+        <h3 class="modal-total">$<span id="modalTotal">0.00</span></h3>
+        <button id="closeModalBtn" class="btn">Cerrar</button>
+    </div>
+</div>
+
+<main>
+<section class="hero container">
+<h2>Equipos y accesorios seleccionados para ti</h2>
+<p>Envío rápido, garantía y soporte técnico.</p>
+</section>
+
+
+<section class="products container">
+<div class="product-grid" id="productGrid">
+<!-- Los productos se inyectan desde script.js -->
+</div>
+</section>
+</main>
+
+
+<footer class="footer">
+<div class="container">
+<p>© <span id="year2"></span> Infinity Tec — Innovación accesible. Creada por Maryana.</p>
+</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>

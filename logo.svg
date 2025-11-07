@@ -1,0 +1,14 @@
+<svg xmlns="logo.svg" viewBox="0 0 120 120">
+  <!-- Fondo con bordes redondeados -->
+  <rect width="120" height="120" rx="20" fill="#0b1220"/>
+  
+  <!-- Símbolo del infinito estilizado -->
+  <g transform="translate(18,18)">
+    <path d="M30 30c15-15 45-15 60 0s-15 45-30 45S15 45 30 30z"
+          fill="none"
+          stroke="#7c5cff"
+          stroke-width="6"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+  </g>
+</svg>

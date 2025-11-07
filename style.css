@@ -1,0 +1,169 @@
+:root{
+    --bg:#0f1724;
+    --card:#18408f;
+    --muted:#829dc2;
+    --accent:#7c5cff
+}
+
+*{
+    box-sizing:border-box
+}
+
+body{
+    margin:0;
+    font-family:Inter, system-ui, Arial;
+    color:#0f1724;
+    background:#4ca7a7
+}
+
+.container{
+    max-width:1100px;
+    margin:0 auto;
+    padding:1rem
+}
+
+.topbar{
+    background:#3246b6;
+    border-bottom:1px solid #4996d4
+}
+
+.topbar-grid{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:.6rem
+}
+
+.logo{
+    width:48px;
+    height:48px
+}
+
+.brand-name{
+    font-weight:700
+}
+
+.search input{
+    padding:.6rem;
+    border-radius:8px;
+    border:1px solid #92b2df;
+    width:240px
+}
+
+.products{
+    padding:1.2rem 0
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:1rem
+}
+
+.product{
+    background:#f4f3f5;
+    padding:1rem;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(12,20,30,.06);
+    display:flex;
+    flex-direction:column;
+    gap:.6rem
+}
+
+.product img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:8px
+}
+
+.price{
+    font-weight:700
+}
+
+.add{
+    margin-top:auto
+}
+
+.footer{
+    background:#fff;
+    padding:1rem;
+    border-top:1px solid #485b80;
+    margin-top:2rem
+}
+
+@media(max-width:700px){
+    .topbar-grid{flex-direction:column;align-items:flex-start}
+    .search input{width:100%}
+}
+
+/* Estilos para el Carrito (Opcional pero recomendado) */
+.carrito-contenedor {
+    border: 1px solid #68c3cf;
+    padding: 15px;
+    border-radius: 8px;
+    background: #bbe7f5;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #b5dfe2;
+    padding: 8px 0;
+}
+
+.cart-item span {
+    flex: 1;
+}
+
+.cart-item button {
+    background: #ff4d4d;
+    color: rgb(153, 235, 250);
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.8em;
+}
+
+/* Estilos para el Modal (Ventana Flotante) */
+.modal-overlay {
+    /* Oculto por defecto */
+    display: none; 
+    
+    position: fixed; /* Se queda fijo en la pantalla */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Fondo oscuro semitransparente */
+    
+    /* Para centrar el contenido */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Asegura que esté por encima de todo */
+}
+
+.modal-content {
+    background: rgb(249, 248, 250);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 400px; /* Ancho máximo */
+}
+
+.modal-total {
+    font-size: 2em;
+    color: #4CAF50; /* Verde */
+    margin: 10px 0;
+}
